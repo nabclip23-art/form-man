@@ -1,0 +1,477 @@
+/* ═══════════════════════════════════════════
+   🎨 Presets v3.0 - Fixed & Enhanced
+   ═══════════════════════════════════════════ */
+
+/* 🔮 Glass (Fixed - now has proper contrast!) */
+.fm-preset-glass {
+    --fm-glass-bg: rgba(255, 255, 255, 0.1);
+    --fm-glass-border: rgba(255, 255, 255, 0.25);
+    --fm-glass-text: #ffffff;
+    --fm-glass-muted: rgba(255, 255, 255, 0.7);
+    --fm-glass-input-bg: rgba(0, 0, 0, 0.2);
+    --fm-glass-accent: #a78bfa;
+
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.4) 0%, rgba(139, 92, 246, 0.4) 100%);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid var(--fm-glass-border);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.25);
+    color: var(--fm-glass-text);
+}
+
+.fm-preset-glass .fm-label {
+    color: var(--fm-glass-text);
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+.fm-preset-glass .fm-description { color: var(--fm-glass-muted); }
+.fm-preset-glass .fm-icon { color: var(--fm-glass-muted); }
+
+.fm-preset-glass .fm-input,
+.fm-preset-glass .fm-textarea,
+.fm-preset-glass .fm-select {
+    background: var(--fm-glass-input-bg);
+    border: 1px solid var(--fm-glass-border);
+    color: var(--fm-glass-text);
+    backdrop-filter: blur(8px);
+}
+.fm-preset-glass .fm-input::placeholder,
+.fm-preset-glass .fm-textarea::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+.fm-preset-glass .fm-input:focus,
+.fm-preset-glass .fm-textarea:focus,
+.fm-preset-glass .fm-select:focus {
+    background: rgba(0, 0, 0, 0.3);
+    border-color: var(--fm-glass-accent);
+    box-shadow: 0 0 0 4px rgba(167, 139, 250, 0.2);
+}
+
+.fm-preset-glass .fm-radio-label,
+.fm-preset-glass .fm-checkbox-label {
+    background: var(--fm-glass-input-bg);
+    border-color: var(--fm-glass-border);
+    color: var(--fm-glass-text);
+}
+.fm-preset-glass .fm-radio-label:hover,
+.fm-preset-glass .fm-checkbox-label:hover {
+    background: rgba(0, 0, 0, 0.3);
+    border-color: var(--fm-glass-accent);
+}
+
+.fm-preset-glass .fm-submit {
+    background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+    font-weight: 700;
+}
+.fm-preset-glass .fm-submit:hover {
+    background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.6);
+    transform: translateY(-2px);
+}
+
+.fm-preset-glass .fm-progress-bar {
+    background: rgba(255, 255, 255, 0.15);
+}
+.fm-preset-glass .fm-progress-fill {
+    background: linear-gradient(90deg, #a78bfa, #8b5cf6);
+}
+
+/* 🌿 Minimal - Clean and simple */
+.fm-preset-minimal {
+    --fm-min-text: #111827;
+    --fm-min-border: #e5e7eb;
+
+    background: #ffffff;
+    box-shadow: none;
+    border: 1px solid var(--fm-min-border);
+    border-radius: 8px;
+    color: var(--fm-min-text);
+}
+.fm-preset-minimal .fm-label { color: var(--fm-min-text); font-weight: 500; }
+.fm-preset-minimal .fm-input,
+.fm-preset-minimal .fm-textarea,
+.fm-preset-minimal .fm-select {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--fm-min-border);
+    border-radius: 0;
+    padding-left: 0;
+    padding-right: 0;
+    color: var(--fm-min-text);
+}
+.fm-preset-minimal .fm-input:focus,
+.fm-preset-minimal .fm-textarea:focus,
+.fm-preset-minimal .fm-select:focus {
+    border-bottom-color: #111827;
+    box-shadow: none;
+}
+.fm-preset-minimal .fm-submit {
+    background: #111827;
+    color: #ffffff;
+    border-radius: 4px;
+    font-weight: 600;
+}
+.fm-preset-minimal .fm-submit:hover {
+    background: #000000;
+}
+
+/* 🌫️ Neumorphism - Soft shadows */
+.fm-preset-neumorph {
+    --fm-neu-bg: #e0e5ec;
+    --fm-neu-text: #2d3748;
+    --fm-neu-shadow-dark: #a3b1c6;
+    --fm-neu-shadow-light: #ffffff;
+
+    background: var(--fm-neu-bg);
+    box-shadow: 12px 12px 24px var(--fm-neu-shadow-dark), -12px -12px 24px var(--fm-neu-shadow-light);
+    border: none;
+    color: var(--fm-neu-text);
+}
+.fm-preset-neumorph .fm-label { color: var(--fm-neu-text); }
+.fm-preset-neumorph .fm-input,
+.fm-preset-neumorph .fm-textarea,
+.fm-preset-neumorph .fm-select {
+    background: var(--fm-neu-bg);
+    border: none;
+    box-shadow: inset 6px 6px 12px var(--fm-neu-shadow-dark), inset -6px -6px 12px var(--fm-neu-shadow-light);
+    color: var(--fm-neu-text);
+}
+.fm-preset-neumorph .fm-input:focus,
+.fm-preset-neumorph .fm-textarea:focus,
+.fm-preset-neumorph .fm-select:focus {
+    box-shadow: inset 8px 8px 16px var(--fm-neu-shadow-dark), inset -8px -8px 16px var(--fm-neu-shadow-light);
+}
+.fm-preset-neumorph .fm-submit {
+    background: var(--fm-neu-bg);
+    color: #6366f1;
+    box-shadow: 6px 6px 12px var(--fm-neu-shadow-dark), -6px -6px 12px var(--fm-neu-shadow-light);
+    font-weight: 700;
+}
+.fm-preset-neumorph .fm-submit:hover {
+    box-shadow: inset 4px 4px 8px var(--fm-neu-shadow-dark), inset -4px -4px 8px var(--fm-neu-shadow-light);
+    transform: none;
+}
+
+/* 🌙 Dark - Elegant dark theme */
+.fm-preset-dark {
+    --fm-dark-bg: #1f2937;
+    --fm-dark-surface: #111827;
+    --fm-dark-text: #f9fafb;
+    --fm-dark-muted: #9ca3af;
+    --fm-dark-border: #374151;
+    --fm-dark-accent: #8b5cf6;
+
+    background: var(--fm-dark-bg);
+    color: var(--fm-dark-text);
+    border: 1px solid var(--fm-dark-border);
+}
+.fm-preset-dark .fm-label { color: var(--fm-dark-text); }
+.fm-preset-dark .fm-description { color: var(--fm-dark-muted); }
+.fm-preset-dark .fm-icon { color: var(--fm-dark-muted); }
+.fm-preset-dark .fm-input,
+.fm-preset-dark .fm-textarea,
+.fm-preset-dark .fm-select {
+    background: var(--fm-dark-surface);
+    border-color: var(--fm-dark-border);
+    color: var(--fm-dark-text);
+}
+.fm-preset-dark .fm-input::placeholder,
+.fm-preset-dark .fm-textarea::placeholder { color: var(--fm-dark-muted); }
+.fm-preset-dark .fm-input:focus,
+.fm-preset-dark .fm-textarea:focus,
+.fm-preset-dark .fm-select:focus {
+    border-color: var(--fm-dark-accent);
+    box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.2);
+}
+.fm-preset-dark .fm-radio-label,
+.fm-preset-dark .fm-checkbox-label {
+    background: var(--fm-dark-surface);
+    border-color: var(--fm-dark-border);
+    color: var(--fm-dark-text);
+}
+.fm-preset-dark .fm-submit {
+    background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* 🌈 Gradient - Vibrant and modern */
+.fm-preset-gradient {
+    --fm-grad-text: #ffffff;
+    --fm-grad-input-bg: rgba(255, 255, 255, 0.95);
+    --fm-grad-input-text: #1f2937;
+
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: var(--fm-grad-text);
+    border: none;
+    box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+}
+.fm-preset-gradient .fm-label {
+    color: var(--fm-grad-text);
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+.fm-preset-gradient .fm-input,
+.fm-preset-gradient .fm-textarea,
+.fm-preset-gradient .fm-select {
+    background: var(--fm-grad-input-bg);
+    border-color: rgba(255, 255, 255, 0.5);
+    color: var(--fm-grad-input-text);
+}
+.fm-preset-gradient .fm-submit {
+    background: #ffffff;
+    color: #667eea;
+    font-weight: 700;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.fm-preset-gradient .fm-submit:hover {
+    background: #f9fafb;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* 📐 Bordered - Brutal and bold */
+.fm-preset-bordered {
+    --fm-bord-bg: #ffffff;
+    --fm-bord-text: #111827;
+    --fm-bord-border: #111827;
+
+    background: var(--fm-bord-bg);
+    border: 3px solid var(--fm-bord-border);
+    border-radius: 0;
+    box-shadow: 8px 8px 0 var(--fm-bord-border);
+    color: var(--fm-bord-text);
+}
+.fm-preset-bordered .fm-label { color: var(--fm-bord-text); font-weight: 700; }
+.fm-preset-bordered .fm-input,
+.fm-preset-bordered .fm-textarea,
+.fm-preset-bordered .fm-select {
+    border: 2px solid var(--fm-bord-border);
+    border-radius: 0;
+    color: var(--fm-bord-text);
+}
+.fm-preset-bordered .fm-submit {
+    background: var(--fm-bord-border);
+    color: #ffffff;
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+.fm-preset-bordered .fm-submit:hover {
+    background: #374151;
+    box-shadow: 4px 4px 0 #6366f1;
+}
+
+/* 🎨 Material Design - Google style */
+.fm-preset-material {
+    --fm-mat-bg: #ffffff;
+    --fm-mat-text: #212121;
+    --fm-mat-muted: #757575;
+    --fm-mat-accent: #1976d2;
+
+    background: var(--fm-mat-bg);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    color: var(--fm-mat-text);
+}
+.fm-preset-material .fm-label { color: var(--fm-mat-muted); font-size: 13px; }
+.fm-preset-material .fm-input,
+.fm-preset-material .fm-textarea,
+.fm-preset-material .fm-select {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+    border-radius: 0;
+    padding-left: 0;
+    padding-right: 0;
+    color: var(--fm-mat-text);
+}
+.fm-preset-material .fm-input:focus,
+.fm-preset-material .fm-textarea:focus,
+.fm-preset-material .fm-select:focus {
+    border-bottom-color: var(--fm-mat-accent);
+    box-shadow: none;
+}
+.fm-preset-material .fm-submit {
+    background: var(--fm-mat-accent);
+    color: #ffffff;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(25, 118, 210, 0.3);
+}
+
+/* 📻 Retro - Vintage vibes */
+.fm-preset-retro {
+    --fm-retro-bg: #fef3c7;
+    --fm-retro-text: #78350f;
+    --fm-retro-border: #92400e;
+    --fm-retro-input-bg: #fffbeb;
+
+    background: var(--fm-retro-bg);
+    border: 3px solid var(--fm-retro-border);
+    border-radius: 0;
+    box-shadow: 6px 6px 0 var(--fm-retro-border);
+    color: var(--fm-retro-text);
+    font-family: 'Courier New', monospace;
+}
+.fm-preset-retro .fm-label {
+    color: var(--fm-retro-text);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+.fm-preset-retro .fm-input,
+.fm-preset-retro .fm-textarea,
+.fm-preset-retro .fm-select {
+    background: var(--fm-retro-input-bg);
+    border: 2px solid var(--fm-retro-border);
+    border-radius: 0;
+    font-family: 'Courier New', monospace;
+    color: var(--fm-retro-text);
+}
+.fm-preset-retro .fm-submit {
+    background: var(--fm-retro-border);
+    color: var(--fm-retro-bg);
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+}
+.fm-preset-retro .fm-submit:hover {
+    background: #78350f;
+    box-shadow: 4px 4px 0 #451a03;
+}
+
+/* 🤖 Cyberpunk - Neon futuristic */
+.fm-preset-cyberpunk {
+    --fm-cyber-bg: #0a0a0f;
+    --fm-cyber-surface: #0c0c14;
+    --fm-cyber-text: #e0f2fe;
+    --fm-cyber-accent: #00f0ff;
+    --fm-cyber-pink: #ff00aa;
+    --fm-cyber-border: #164e63;
+
+    background: var(--fm-cyber-bg);
+    border: 2px solid var(--fm-cyber-accent);
+    border-radius: 0;
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.3), inset 0 0 20px rgba(0, 240, 255, 0.05);
+    color: var(--fm-cyber-text);
+    font-family: 'Courier New', monospace;
+}
+.fm-preset-cyberpunk .fm-label {
+    color: var(--fm-cyber-accent);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 700;
+}
+.fm-preset-cyberpunk .fm-input,
+.fm-preset-cyberpunk .fm-textarea,
+.fm-preset-cyberpunk .fm-select {
+    background: var(--fm-cyber-surface);
+    border: 1px solid var(--fm-cyber-border);
+    color: var(--fm-cyber-accent);
+    font-family: 'Courier New', monospace;
+    border-radius: 0;
+}
+.fm-preset-cyberpunk .fm-input:focus,
+.fm-preset-cyberpunk .fm-textarea:focus,
+.fm-preset-cyberpunk .fm-select:focus {
+    border-color: var(--fm-cyber-accent);
+    box-shadow: 0 0 12px rgba(0, 240, 255, 0.4);
+}
+.fm-preset-cyberpunk .fm-submit {
+    background: transparent;
+    border: 2px solid var(--fm-cyber-accent);
+    color: var(--fm-cyber-accent);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-family: 'Courier New', monospace;
+    border-radius: 0;
+    font-weight: 700;
+}
+.fm-preset-cyberpunk .fm-submit:hover {
+    background: var(--fm-cyber-accent);
+    color: var(--fm-cyber-bg);
+    box-shadow: 0 0 30px rgba(0, 240, 255, 0.5);
+}
+
+/* 🧁 Pastel - Soft and cute */
+.fm-preset-pastel {
+    --fm-pastel-bg: linear-gradient(135deg, #fce7f3 0%, #e0e7ff 100%);
+    --fm-pastel-text: #831843;
+    --fm-pastel-muted: #9d174d;
+    --fm-pastel-border: #fbcfe8;
+    --fm-pastel-accent: #f472b6;
+    --fm-pastel-input-bg: rgba(255, 255, 255, 0.8);
+
+    background: var(--fm-pastel-bg);
+    border: 2px solid var(--fm-pastel-border);
+    border-radius: 20px;
+    color: var(--fm-pastel-text);
+}
+.fm-preset-pastel .fm-label {
+    color: var(--fm-pastel-muted);
+    font-weight: 600;
+}
+.fm-preset-pastel .fm-input,
+.fm-preset-pastel .fm-textarea,
+.fm-preset-pastel .fm-select {
+    background: var(--fm-pastel-input-bg);
+    border: 2px solid var(--fm-pastel-border);
+    border-radius: 16px;
+    color: var(--fm-pastel-text);
+}
+.fm-preset-pastel .fm-input:focus,
+.fm-preset-pastel .fm-textarea:focus,
+.fm-preset-pastel .fm-select:focus {
+    border-color: var(--fm-pastel-accent);
+    box-shadow: 0 0 0 4px rgba(244, 114, 182, 0.15);
+}
+.fm-preset-pastel .fm-submit {
+    background: linear-gradient(135deg, #f472b6 0%, #a78bfa 100%);
+    color: #ffffff;
+    border-radius: 16px;
+    font-weight: 700;
+}
+
+/* 🏛️ Modern (Default) - Clean and professional */
+.fm-preset-modern {
+    --fm-mod-bg: #ffffff;
+    --fm-mod-text: #1f2937;
+    --fm-mod-muted: #6b7280;
+    --fm-mod-border: #e5e7eb;
+    --fm-mod-surface: #f9fafb;
+    --fm-mod-accent: #6366f1;
+
+    background: var(--fm-mod-bg);
+    color: var(--fm-mod-text);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+.fm-preset-modern .fm-label { color: var(--fm-mod-text); }
+.fm-preset-modern .fm-description { color: var(--fm-mod-muted); }
+.fm-preset-modern .fm-input,
+.fm-preset-modern .fm-textarea,
+.fm-preset-modern .fm-select {
+    background: var(--fm-mod-surface);
+    border-color: var(--fm-mod-border);
+    color: var(--fm-mod-text);
+}
+.fm-preset-modern .fm-input:focus,
+.fm-preset-modern .fm-textarea:focus,
+.fm-preset-modern .fm-select:focus {
+    border-color: var(--fm-mod-accent);
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+    background: #ffffff;
+}
+.fm-preset-modern .fm-submit {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    color: #ffffff;
+    font-weight: 700;
+}
